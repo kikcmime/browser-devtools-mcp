@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Kinsight Browser DevTools Bridge",
+  "version": "0.1.0",
+  "description": "Bridge browser DevTools data to MCP Server for AI assistance",
+  "permissions": ["tabs", "activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

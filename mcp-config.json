@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "browser-devtools": {
+      "command": "node",
+      "args": ["/Users/wtf/Desktop/kins-mcp/browser-devtools-mcp/dist/index.js"],
+      "env": {
+        "CDP_PORT": "9222"
+      }
+    }
+  }
+}
